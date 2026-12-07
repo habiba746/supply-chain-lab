@@ -1,0 +1,22 @@
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Files created when the demo runs (regenerated every time)
+lab_output/
+sbom.cdx.json
+*.sig
+*.bundle
+
+# Private signing keys must NEVER be committed
+*.key
+
+# macOS / editor clutter
+.DS_Store
+.vscode/
+.idea/

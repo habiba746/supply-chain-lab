@@ -1,0 +1,15 @@
+# VULNERABLE VERSION -- used for the "before" demo.
+# Every package is pinned to an exact version (a lockfile).
+flask==2.0.1
+werkzeug==2.0.1
+jinja2==3.0.1
+requests==2.25.0
+click==8.1.8
+itsdangerous==2.2.0
+markupsafe==3.0.4
+certifi==2026.11.20
+chardet==3.0.4
+idna==2.10
+urllib3==1.26.20
+# The developer meant to add something else and typed this instead:
+./fake_packages/reqeusts
