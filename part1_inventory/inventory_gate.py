@@ -66,8 +66,11 @@ def closest_lookalike(name, known_names):
 
 # ---------------------------------------------------------------- loading input
 def load_approved(path):
+    """Return {package name: [approved versions]}. A JSON value may be one
+    version ("2.2.5") or a list of reviewed versions (["10.0.0", "13.0.0"])."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
-    return {normalize(name): version for name, version in data["approved"].items()}
+    return {normalize(name): (versions if isinstance(versions, list) else [versions])
+            for name, versions in data["approved"].items()}
 
 
 def components_from_sbom(path):
@@ -128,8 +131,9 @@ def check(components, approved):
             continue
 
         # Rule 2: the version must be the reviewed one (stops surprise updates).
-        if version and approved[name] and version != approved[name]:
-            findings.append(("BLOCK", f"{name} is version {version}, but {approved[name]} was approved"))
+        if version and version not in approved[name]:
+            allowed = " or ".join(approved[name])
+            findings.append(("BLOCK", f"{name} is version {version}, but {allowed} was approved"))
 
         # Rule 3: approved components should still say who made them.
         if supplier == "unknown":
