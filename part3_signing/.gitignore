@@ -1,0 +1,5 @@
+# Keys and build outputs are generated on each laptop; never commit them.
+keys/
+dist/
+venv/
+deployed/
