@@ -23,7 +23,7 @@ DIST_DIR = Path(__file__).resolve().parent / "dist"
 PACKAGE = DIST_DIR / "myapp-1.0.0.tar.gz"
 
 # The files that make up the application we ship.
-APP_FILES = ["app.py", "requirements-fixed.txt"]
+APP_FILES = ["app.py", "requirements-patched.txt"]
 
 
 def sha256_file(path):
