@@ -30,8 +30,9 @@ pip install ──► Gate 1: Inventory ──► Gate 2: Vulnerability scan ─
 supply-chain-lab/
 ├── app/                        Shared Flask app (the target)
 │   ├── app.py
-│   ├── requirements.txt        "Before": contains the typo
-│   └── requirements-fixed.txt  "After": typo removed
+│   ├── requirements.txt          Start: typo + vulnerable Pillow 10.0.0
+│   ├── requirements-fixed.txt    After Gate 1: typo removed
+│   └── requirements-patched.txt  After Gate 2: Pillow upgraded to 13.0.0
 ├── fake_packages/
 │   └── reqeusts/setup.py       Fake typosquat of "requests" (lab only)
 ├── part1_inventory/            Part 1: SBOM generation + inventory gate
@@ -44,27 +45,43 @@ supply-chain-lab/
 
 ## Requirements
 
-- Python **3.9 or newer** (the version built into macOS works)
+- Python **3.12** for everyone (install it from https://www.python.org/downloads/). Other versions cannot install the exact package versions the demo needs.
 - Internet access for the first `pip install` only
 
 ## Setup (run from the repository root)
 
 **macOS / Linux**
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 ```
 
 **Windows (PowerShell)**
 ```powershell
-python -m venv .venv
+py -3.12 -m venv .venv
 .venv\Scripts\activate
 python -m pip install --upgrade pip
 ```
 
 > `pip install --upgrade pip` is required: older pip versions build local
 > packages in a temporary folder, and the demo output would not appear.
+
+## Run the whole pipeline
+
+```bash
+python pipeline.py build    # Gate 1 -> Gate 2 -> sign the release
+python pipeline.py deploy   # Gate 3 (verify) -> start the app
+```
+The pipeline stops at the first gate that fails. The full demo story:
+
+| Step | Who | Command | Result |
+|---|---|---|---|
+| 1 | Habiba | `pip install -r app/requirements.txt`, then `python pipeline.py build` | Stopped at **Gate 1** (typosquat `reqeusts`) |
+| 2 | Habiba | `pip uninstall -y reqeusts`, then `python pipeline.py build` | Gate 1 passes, stopped at **Gate 2** (Pillow 10.0.0) |
+| 3 | Adham | `pip install -r app/requirements-patched.txt`, then `python pipeline.py build` | Gates 1-2 pass, release signed |
+| 4 | Omar | `python pipeline.py deploy` | Gate 3 passes, app starts |
+| 5 | Omar | tamper with `dist/`, then `python pipeline.py deploy` | Stopped at **Gate 3** |
 
 ---
 
@@ -132,7 +149,7 @@ dependencies that the requirements file does not list.
 |---|---|
 | Component not on the approved list | BLOCK |
 | …and its name is ≥ 80% similar to a popular package | BLOCK, reported as likely typosquat |
-| Version differs from the approved version | BLOCK |
+| Version is not one of the approved versions | BLOCK |
 | No supplier information | WARN |
 
 Exit code `0` = pass, `1` = blocked, so the gate can be used in scripts and CI pipelines.

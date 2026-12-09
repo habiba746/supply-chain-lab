@@ -1,0 +1,3514 @@
+{
+ "certifi==2026.11.20": [],
+ "chardet==3.0.4": [],
+ "charset-normalizer==3.5.3": [],
+ "click==8.1.8": [],
+ "flask==2.0.1": [
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "PYSEC-2026-2151"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "GHSA-68rp-wp8r-4726",
+   "severity": "LOW",
+   "summary": "Flask session does not add `Vary: Cookie` header when accessed in some ways"
+  },
+  {
+   "aliases": [
+    "CVE-2023-30861",
+    "PYSEC-2023-62"
+   ],
+   "fixed": [
+    "2.2.5",
+    "2.3.2"
+   ],
+   "id": "GHSA-m2qf-hxjv-5gpq",
+   "severity": "HIGH",
+   "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header"
+  },
+  {
+   "aliases": [
+    "CVE-2023-30861",
+    "GHSA-m2qf-hxjv-5gpq"
+   ],
+   "fixed": [
+    "2.2.5",
+    "2.3.2",
+    "afd63b16170b7c047f5758eb910c416511e9c965",
+    "70f906c51ce49c485f1d355703e9cc3386b1cc2b"
+   ],
+   "id": "PYSEC-2023-62",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "GHSA-68rp-wp8r-4726"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "PYSEC-2026-2151",
+   "severity": "UNKNOWN",
+   "summary": ""
+  }
+ ],
+ "flask==2.2.5": [
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "PYSEC-2026-2151"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "GHSA-68rp-wp8r-4726",
+   "severity": "LOW",
+   "summary": "Flask session does not add `Vary: Cookie` header when accessed in some ways"
+  },
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "GHSA-68rp-wp8r-4726"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "PYSEC-2026-2151",
+   "severity": "UNKNOWN",
+   "summary": ""
+  }
+ ],
+ "flask==3.0.0": [
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "PYSEC-2026-2151"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "GHSA-68rp-wp8r-4726",
+   "severity": "LOW",
+   "summary": "Flask session does not add `Vary: Cookie` header when accessed in some ways"
+  },
+  {
+   "aliases": [
+    "CVE-2026-27205",
+    "GHSA-68rp-wp8r-4726"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "PYSEC-2026-2151",
+   "severity": "UNKNOWN",
+   "summary": ""
+  }
+ ],
+ "idna==2.10": [
+  {
+   "aliases": [
+    "CVE-2026-45409",
+    "PYSEC-2026-215"
+   ],
+   "fixed": [
+    "3.15"
+   ],
+   "id": "GHSA-65pc-fj4g-8rjx",
+   "severity": "MODERATE",
+   "summary": "Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix"
+  },
+  {
+   "aliases": [
+    "CVE-2024-3651",
+    "PYSEC-2024-60"
+   ],
+   "fixed": [
+    "3.7"
+   ],
+   "id": "GHSA-jjg7-2v4v-x38h",
+   "severity": "MODERATE",
+   "summary": "Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode"
+  },
+  {
+   "aliases": [
+    "CVE-2024-3651",
+    "GHSA-jjg7-2v4v-x38h"
+   ],
+   "fixed": [
+    "1d365e17e10d72d0b7876316fc7b9ca0eebdd38d",
+    "3.7"
+   ],
+   "id": "PYSEC-2024-60",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2026-45409",
+    "GHSA-65pc-fj4g-8rjx"
+   ],
+   "fixed": [
+    "3.15"
+   ],
+   "id": "PYSEC-2026-215",
+   "severity": "UNKNOWN",
+   "summary": ""
+  }
+ ],
+ "itsdangerous==2.2.0": [],
+ "jinja2==3.0.1": [
+  {
+   "aliases": [
+    "CVE-2025-27516",
+    "PYSEC-2026-1471"
+   ],
+   "fixed": [
+    "3.1.6"
+   ],
+   "id": "GHSA-cpwx-vrp4-4pq7",
+   "severity": "MODERATE",
+   "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method"
+  },
+  {
+   "aliases": [
+    "CVE-2024-56201",
+    "PYSEC-2026-1472"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "GHSA-gmj6-6f8f-6699",
+   "severity": "MODERATE",
+   "summary": "Jinja has a sandbox breakout through malicious filenames"
+  },
+  {
+   "aliases": [
+    "CVE-2024-22195",
+    "PYSEC-2026-1473"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "GHSA-h5c8-rqwp-cp95",
+   "severity": "MODERATE",
+   "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+  },
+  {
+   "aliases": [
+    "CVE-2024-34064",
+    "PYSEC-2026-1474"
+   ],
+   "fixed": [
+    "3.1.4"
+   ],
+   "id": "GHSA-h75v-3vvj-5mfj",
+   "severity": "MODERATE",
+   "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+  },
+  {
+   "aliases": [
+    "CVE-2024-56326",
+    "PYSEC-2026-1475"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "GHSA-q2x7-8rv6-6q7h",
+   "severity": "MODERATE",
+   "summary": "Jinja has a sandbox breakout through indirect reference to format method"
+  },
+  {
+   "aliases": [
+    "CVE-2025-27516",
+    "GHSA-cpwx-vrp4-4pq7"
+   ],
+   "fixed": [
+    "3.1.6"
+   ],
+   "id": "PYSEC-2026-1471",
+   "severity": "UNKNOWN",
+   "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method"
+  },
+  {
+   "aliases": [
+    "CVE-2024-56201",
+    "GHSA-gmj6-6f8f-6699"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "PYSEC-2026-1472",
+   "severity": "UNKNOWN",
+   "summary": "Jinja has a sandbox breakout through malicious filenames"
+  },
+  {
+   "aliases": [
+    "CVE-2024-22195",
+    "GHSA-h5c8-rqwp-cp95"
+   ],
+   "fixed": [
+    "3.1.3"
+   ],
+   "id": "PYSEC-2026-1473",
+   "severity": "UNKNOWN",
+   "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+  },
+  {
+   "aliases": [
+    "CVE-2024-34064",
+    "GHSA-h75v-3vvj-5mfj"
+   ],
+   "fixed": [
+    "3.1.4"
+   ],
+   "id": "PYSEC-2026-1474",
+   "severity": "UNKNOWN",
+   "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+  },
+  {
+   "aliases": [
+    "CVE-2024-56326",
+    "GHSA-q2x7-8rv6-6q7h"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "PYSEC-2026-1475",
+   "severity": "UNKNOWN",
+   "summary": "Jinja has a sandbox breakout through indirect reference to format method"
+  }
+ ],
+ "markupsafe==3.0.4": [],
+ "pillow==10.0.0": [
+  {
+   "aliases": [
+    "BIT-pillow-2026-112390",
+    "CVE-2026-112390"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-22hg-r758-rrw9",
+   "severity": "HIGH",
+   "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96638",
+    "CVE-2026-96638"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-24rc-8hj2-v98c",
+   "severity": "MODERATE",
+   "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112391",
+    "CVE-2026-112391"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-254f-3936-288h",
+   "severity": "MODERATE",
+   "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112392",
+    "CVE-2026-112392",
+    "PYSEC-2026-4326"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-27h8-gf7j-v5hc",
+   "severity": "HIGH",
+   "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112393",
+    "CVE-2026-112393"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-332p-7hrc-92wf",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-50447",
+    "CVE-2023-50447",
+    "PYSEC-2026-457"
+   ],
+   "fixed": [
+    "10.2.0"
+   ],
+   "id": "GHSA-3f63-hfp8-52jq",
+   "severity": "CRITICAL",
+   "summary": "Arbitrary Code Execution in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96642",
+    "CVE-2026-96642",
+    "PYSEC-2026-4341"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-3j72-p6qg-6xp7",
+   "severity": "HIGH",
+   "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2024-28219",
+    "CVE-2024-28219",
+    "PYSEC-2026-1793"
+   ],
+   "fixed": [
+    "10.3.0"
+   ],
+   "id": "GHSA-44wm-f244-xhp3",
+   "severity": "HIGH",
+   "summary": "Pillow buffer overflow vulnerability"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112394",
+    "CVE-2026-112394",
+    "PYSEC-2026-4327"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-4558-3h8r-v8xp",
+   "severity": "MODERATE",
+   "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55379",
+    "CVE-2026-55379",
+    "PYSEC-2026-2255"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-45hq-cxwh-f6vc",
+   "severity": "HIGH",
+   "summary": "Pillow `BdfFontFile`: `Image.new()` called without `_decompression_bomb_check()` \u2014 bomb protection bypass via font loading"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112395",
+    "CVE-2026-112395"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-462x-pgg6-55fp",
+   "severity": "MODERATE",
+   "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96641",
+    "CVE-2026-96641",
+    "PYSEC-2026-4340"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-4rm8-3hmm-39fg",
+   "severity": "MODERATE",
+   "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55798",
+    "CVE-2026-55798",
+    "PYSEC-2026-2257"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-4x4j-2g7c-83w6",
+   "severity": "MODERATE",
+   "summary": "Pillow: WindowsViewer.get_command() OS command injection via unescaped shell path"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112397",
+    "CVE-2026-112397",
+    "PYSEC-2026-4329"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-58r4-6rv3-gfh8",
+   "severity": "HIGH",
+   "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112398",
+    "CVE-2026-112398",
+    "PYSEC-2026-4330"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-5x8w-8jj5-q52h",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54060",
+    "CVE-2026-54060",
+    "PYSEC-2026-2254"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-5x94-69rx-g8h2",
+   "severity": "HIGH",
+   "summary": "Pillow: `FontFile.compile()`: `Image.new()` called without `_decompression_bomb_check()`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112399",
+    "CVE-2026-112399"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-5xm2-6676-qcp9",
+   "severity": "HIGH",
+   "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54058",
+    "CVE-2026-54058",
+    "PYSEC-2026-3493"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-62p4-gmf7-7g93",
+   "severity": "HIGH",
+   "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112400",
+    "CVE-2026-112400"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-65qm-jvmh-6pqg",
+   "severity": "HIGH",
+   "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59199",
+    "CVE-2026-59199",
+    "PYSEC-2026-3451"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-6r8x-57c9-28j4",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112401",
+    "CVE-2026-112401"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-74r2-7ff9-mjj2",
+   "severity": "MODERATE",
+   "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112402",
+    "CVE-2026-112402",
+    "PYSEC-2026-4331"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-7mwm-ghpf-9vrm",
+   "severity": "HIGH",
+   "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112403",
+    "CVE-2026-112403",
+    "PYSEC-2026-4332"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-8g5g-8vmr-9782",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54059",
+    "CVE-2026-54059",
+    "PYSEC-2026-2253"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-8v84-f9pq-wr9x",
+   "severity": "HIGH",
+   "summary": "Pillow `PcfFontFile._load_bitmaps()`: `Image.frombytes()` called without `_decompression_bomb_check()` \u2014 bomb protection bypass via PCF font loading"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59205",
+    "CVE-2026-59205",
+    "PYSEC-2026-3453"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-9hw9-ch79-4vh6",
+   "severity": "HIGH",
+   "summary": "Pillow: Controlled heap out-of-bounds write in Pillow `ImageCmsTransform.apply()` via output mode mismatch"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96644",
+    "CVE-2026-96644",
+    "PYSEC-2026-4343"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-9v9v-9qvf-h2hj",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112404",
+    "CVE-2026-112404"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-c6hw-5grf-ff96",
+   "severity": "HIGH",
+   "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112406",
+    "CVE-2026-112406"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-f2g6-542v-9j58",
+   "severity": "HIGH",
+   "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112891",
+    "CVE-2026-112891"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-fc9g-5qg7-mf45",
+   "severity": "MODERATE",
+   "summary": "Pillow: Quadratic GIF comment copying during save"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59198",
+    "CVE-2026-59198",
+    "PYSEC-2026-3494"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-fj7v-r99m-22gq",
+   "severity": "MODERATE",
+   "summary": "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96778",
+    "CVE-2026-96778"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-g7cr-3p24-7wf7",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96637",
+    "CVE-2026-96637",
+    "PYSEC-2026-4338"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-g842-9rc4-69pw",
+   "severity": "HIGH",
+   "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112892",
+    "CVE-2026-112892"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-gg2r-wvfm-q9rx",
+   "severity": "HIGH",
+   "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112893",
+    "CVE-2026-112893"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-j4m9-6w36-pw47",
+   "severity": "HIGH",
+   "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active"
+  },
+  {
+   "aliases": [
+    "A-299477569",
+    "ASB-A-299477569",
+    "CVE-2023-4863",
+    "CVE-2023-5129",
+    "PYSEC-2026-1794",
+    "RUSTSEC-2023-0060",
+    "RUSTSEC-2023-0061"
+   ],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "GHSA-j7hp-h8jx-5ppr",
+   "severity": "HIGH",
+   "summary": "libwebp: OOB write in BuildHuffmanTable"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112894",
+    "CVE-2026-112894"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-jg86-v3jv-hrpm",
+   "severity": "HIGH",
+   "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59200",
+    "CVE-2026-59200",
+    "PYSEC-2026-3495"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-jjj6-mw9f-p565",
+   "severity": "HIGH",
+   "summary": "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96640",
+    "CVE-2026-96640"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-mrfp-p49p-3hf2",
+   "severity": "HIGH",
+   "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112895",
+    "CVE-2026-112895"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-p4wg-p73j-c528",
+   "severity": "HIGH",
+   "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96636",
+    "CVE-2026-96636",
+    "PYSEC-2026-4337"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-p8hx-v2p6-rp84",
+   "severity": "MODERATE",
+   "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112896",
+    "CVE-2026-112896",
+    "PYSEC-2026-4334"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-pchr-8j38-3x4p",
+   "severity": "HIGH",
+   "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55380",
+    "CVE-2026-55380",
+    "PYSEC-2026-2256"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-phj9-mv4w-65pm",
+   "severity": "HIGH",
+   "summary": "Pillow `GdImageFile._open()`: image dimensions accepted without `_decompression_bomb_check()`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112897",
+    "CVE-2026-112897"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-q45j-58j2-45rg",
+   "severity": "HIGH",
+   "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42310",
+    "CVE-2026-42310",
+    "PYSEC-2026-2874"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "GHSA-r73j-pqj5-w3x7",
+   "severity": "MODERATE",
+   "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112898",
+    "CVE-2026-112898"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-rfgq-q3w2-pmv2",
+   "severity": "MODERATE",
+   "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59204",
+    "CVE-2026-59204",
+    "PYSEC-2026-3496"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-vjc4-5qp5-m44j",
+   "severity": "HIGH",
+   "summary": "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112899",
+    "CVE-2026-112899"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-vx6w-vv9f-6gvg",
+   "severity": "MODERATE",
+   "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112900",
+    "CVE-2026-112900"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-w889-685w-c8fh",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42308",
+    "CVE-2026-42308",
+    "PYSEC-2026-165"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "GHSA-wjx4-4jcj-g98j",
+   "severity": "MODERATE",
+   "summary": "Pillow has an integer overflow when processing fonts"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-128066",
+    "CVE-2026-128066"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-wqgw-9xfh-qf2g",
+   "severity": "MODERATE",
+   "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-128067",
+    "CVE-2026-128067"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xcvg-w56q-r89m",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112901",
+    "CVE-2026-112901",
+    "PYSEC-2026-4335"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xgh8-jp6q-p5x8",
+   "severity": "MODERATE",
+   "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59197",
+    "CVE-2026-59197",
+    "PYSEC-2026-3454"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-xj96-63gp-2gmr",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap out-of-bounds write in `ImageFilter.RankFilter` via integer overflow in `ImagingExpand`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112902",
+    "CVE-2026-112902",
+    "PYSEC-2026-4363"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xvh5-g6gv-559v",
+   "severity": "HIGH",
+   "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags"
+  },
+  {
+   "aliases": [],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "PYSEC-2023-175",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42308",
+    "CVE-2026-42308",
+    "GHSA-wjx4-4jcj-g98j"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "PYSEC-2026-165",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2024-28219",
+    "CVE-2024-28219",
+    "GHSA-44wm-f244-xhp3"
+   ],
+   "fixed": [
+    "10.3.0"
+   ],
+   "id": "PYSEC-2026-1793",
+   "severity": "UNKNOWN",
+   "summary": "Pillow buffer overflow vulnerability"
+  },
+  {
+   "aliases": [
+    "A-299477569",
+    "ASB-A-299477569",
+    "CVE-2023-4863",
+    "CVE-2023-5129",
+    "GHSA-j7hp-h8jx-5ppr",
+    "RUSTSEC-2023-0060",
+    "RUSTSEC-2023-0061"
+   ],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "PYSEC-2026-1794",
+   "severity": "UNKNOWN",
+   "summary": "libwebp: OOB write in BuildHuffmanTable"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54059",
+    "CVE-2026-54059",
+    "GHSA-8v84-f9pq-wr9x"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2253",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54060",
+    "CVE-2026-54060",
+    "GHSA-5x94-69rx-g8h2"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2254",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55379",
+    "CVE-2026-55379",
+    "GHSA-45hq-cxwh-f6vc"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2255",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55380",
+    "CVE-2026-55380",
+    "GHSA-phj9-mv4w-65pm"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2256",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55798",
+    "CVE-2026-55798",
+    "GHSA-4x4j-2g7c-83w6"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2257",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42310",
+    "CVE-2026-42310",
+    "GHSA-r73j-pqj5-w3x7"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "PYSEC-2026-2874",
+   "severity": "UNKNOWN",
+   "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59199",
+    "CVE-2026-59199",
+    "GHSA-6r8x-57c9-28j4"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3451",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59205",
+    "CVE-2026-59205",
+    "GHSA-9hw9-ch79-4vh6"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3453",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59197",
+    "CVE-2026-59197",
+    "GHSA-xj96-63gp-2gmr"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3454",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54058",
+    "CVE-2026-54058",
+    "GHSA-62p4-gmf7-7g93"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3493",
+   "severity": "UNKNOWN",
+   "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59198",
+    "CVE-2026-59198",
+    "GHSA-fj7v-r99m-22gq"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3494",
+   "severity": "UNKNOWN",
+   "summary": "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59200",
+    "CVE-2026-59200",
+    "GHSA-jjj6-mw9f-p565"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3495",
+   "severity": "UNKNOWN",
+   "summary": "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59204",
+    "CVE-2026-59204",
+    "GHSA-vjc4-5qp5-m44j"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3496",
+   "severity": "UNKNOWN",
+   "summary": "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112392",
+    "CVE-2026-112392",
+    "GHSA-27h8-gf7j-v5hc"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4326",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112394",
+    "CVE-2026-112394",
+    "GHSA-4558-3h8r-v8xp"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4327",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112397",
+    "CVE-2026-112397",
+    "GHSA-58r4-6rv3-gfh8"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4329",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112398",
+    "CVE-2026-112398",
+    "GHSA-5x8w-8jj5-q52h"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4330",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112402",
+    "CVE-2026-112402",
+    "GHSA-7mwm-ghpf-9vrm"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4331",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112403",
+    "CVE-2026-112403",
+    "GHSA-8g5g-8vmr-9782"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4332",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112896",
+    "CVE-2026-112896",
+    "GHSA-pchr-8j38-3x4p"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4334",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112901",
+    "CVE-2026-112901",
+    "GHSA-xgh8-jp6q-p5x8"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4335",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96636",
+    "CVE-2026-96636",
+    "GHSA-p8hx-v2p6-rp84"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4337",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96637",
+    "CVE-2026-96637",
+    "GHSA-g842-9rc4-69pw"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4338",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96641",
+    "CVE-2026-96641",
+    "GHSA-4rm8-3hmm-39fg"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4340",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96642",
+    "CVE-2026-96642",
+    "GHSA-3j72-p6qg-6xp7"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4341",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96644",
+    "CVE-2026-96644",
+    "GHSA-9v9v-9qvf-h2hj"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4343",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112902",
+    "CVE-2026-112902",
+    "GHSA-xvh5-g6gv-559v"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4363",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-50447",
+    "CVE-2023-50447",
+    "GHSA-3f63-hfp8-52jq"
+   ],
+   "fixed": [
+    "10.2.0"
+   ],
+   "id": "PYSEC-2026-457",
+   "severity": "UNKNOWN",
+   "summary": "Arbitrary Code Execution in Pillow"
+  }
+ ],
+ "pillow==13.0.0": [],
+ "pillow==8.1.0": [
+  {
+   "aliases": [
+    "BIT-pillow-2026-112390",
+    "CVE-2026-112390"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-22hg-r758-rrw9",
+   "severity": "HIGH",
+   "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112391",
+    "CVE-2026-112391"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-254f-3936-288h",
+   "severity": "MODERATE",
+   "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112392",
+    "CVE-2026-112392",
+    "PYSEC-2026-4326"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-27h8-gf7j-v5hc",
+   "severity": "HIGH",
+   "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112393",
+    "CVE-2026-112393"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-332p-7hrc-92wf",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-50447",
+    "CVE-2023-50447",
+    "PYSEC-2026-457"
+   ],
+   "fixed": [
+    "10.2.0"
+   ],
+   "id": "GHSA-3f63-hfp8-52jq",
+   "severity": "CRITICAL",
+   "summary": "Arbitrary Code Execution in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96642",
+    "CVE-2026-96642",
+    "PYSEC-2026-4341"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-3j72-p6qg-6xp7",
+   "severity": "HIGH",
+   "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27922",
+    "CVE-2021-27922",
+    "PYSEC-2021-41"
+   ],
+   "fixed": [
+    "8.1.2"
+   ],
+   "id": "GHSA-3wvg-mj6g-m9cv",
+   "severity": "HIGH",
+   "summary": "Pillow Uncontrolled Resource Consumption"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2024-28219",
+    "CVE-2024-28219",
+    "PYSEC-2026-1793"
+   ],
+   "fixed": [
+    "10.3.0"
+   ],
+   "id": "GHSA-44wm-f244-xhp3",
+   "severity": "HIGH",
+   "summary": "Pillow buffer overflow vulnerability"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112394",
+    "CVE-2026-112394",
+    "PYSEC-2026-4327"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-4558-3h8r-v8xp",
+   "severity": "MODERATE",
+   "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55379",
+    "CVE-2026-55379",
+    "PYSEC-2026-2255"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-45hq-cxwh-f6vc",
+   "severity": "HIGH",
+   "summary": "Pillow `BdfFontFile`: `Image.new()` called without `_decompression_bomb_check()` \u2014 bomb protection bypass via font loading"
+  },
+  {
+   "aliases": [],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "GHSA-4fx9-vc88-q2xc",
+   "severity": "LOW",
+   "summary": "Infinite loop in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96641",
+    "CVE-2026-96641",
+    "PYSEC-2026-4340"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-4rm8-3hmm-39fg",
+   "severity": "MODERATE",
+   "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55798",
+    "CVE-2026-55798",
+    "PYSEC-2026-2257"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-4x4j-2g7c-83w6",
+   "severity": "MODERATE",
+   "summary": "Pillow: WindowsViewer.get_command() OS command injection via unescaped shell path"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25289",
+    "CVE-2021-25289",
+    "PYSEC-2021-35"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "GHSA-57h3-9rgr-c24m",
+   "severity": "CRITICAL",
+   "summary": "Out of bounds write in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112397",
+    "CVE-2026-112397",
+    "PYSEC-2026-4329"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-58r4-6rv3-gfh8",
+   "severity": "HIGH",
+   "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112398",
+    "CVE-2026-112398",
+    "PYSEC-2026-4330"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-5x8w-8jj5-q52h",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54060",
+    "CVE-2026-54060",
+    "PYSEC-2026-2254"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-5x94-69rx-g8h2",
+   "severity": "HIGH",
+   "summary": "Pillow: `FontFile.compile()`: `Image.new()` called without `_decompression_bomb_check()`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112399",
+    "CVE-2026-112399"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-5xm2-6676-qcp9",
+   "severity": "HIGH",
+   "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54058",
+    "CVE-2026-54058",
+    "PYSEC-2026-3493"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-62p4-gmf7-7g93",
+   "severity": "HIGH",
+   "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59199",
+    "CVE-2026-59199",
+    "PYSEC-2026-3451"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-6r8x-57c9-28j4",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112401",
+    "CVE-2026-112401"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-74r2-7ff9-mjj2",
+   "severity": "MODERATE",
+   "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-34552",
+    "CVE-2021-34552",
+    "PYSEC-2021-331"
+   ],
+   "fixed": [
+    "8.3.0"
+   ],
+   "id": "GHSA-7534-mm45-c74v",
+   "severity": "CRITICAL",
+   "summary": "Buffer Overflow in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25287",
+    "CVE-2021-25287",
+    "PYSEC-2021-137"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-77gc-v2xv-rvvh",
+   "severity": "HIGH",
+   "summary": "Out-of-bounds Read in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112402",
+    "CVE-2026-112402",
+    "PYSEC-2026-4331"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-7mwm-ghpf-9vrm",
+   "severity": "HIGH",
+   "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28676",
+    "CVE-2021-28676",
+    "PYSEC-2021-92"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-7r7m-5h27-29hp",
+   "severity": "HIGH",
+   "summary": "Potential infinite loop in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112403",
+    "CVE-2026-112403",
+    "PYSEC-2026-4332"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-8g5g-8vmr-9782",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-44271",
+    "CVE-2023-44271",
+    "PYSEC-2023-227"
+   ],
+   "fixed": [
+    "10.0.0"
+   ],
+   "id": "GHSA-8ghj-p4vj-mr35",
+   "severity": "HIGH",
+   "summary": "Pillow Denial of Service vulnerability"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54059",
+    "CVE-2026-54059",
+    "PYSEC-2026-2253"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-8v84-f9pq-wr9x",
+   "severity": "HIGH",
+   "summary": "Pillow `PcfFontFile._load_bitmaps()`: `Image.frombytes()` called without `_decompression_bomb_check()` \u2014 bomb protection bypass via PCF font loading"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22817",
+    "CVE-2022-22817",
+    "PYSEC-2022-10"
+   ],
+   "fixed": [
+    "9.0.1"
+   ],
+   "id": "GHSA-8vj2-vxx3-667w",
+   "severity": "CRITICAL",
+   "summary": "Arbitrary expression injection in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25290",
+    "CVE-2021-25290",
+    "PYSEC-2021-36"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "GHSA-8xjq-8fcg-g5hw",
+   "severity": "HIGH",
+   "summary": "Out-of-bounds Write in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27923",
+    "CVE-2021-27923",
+    "PYSEC-2021-42"
+   ],
+   "fixed": [
+    "8.1.2"
+   ],
+   "id": "GHSA-95q3-8gr9-gm8w",
+   "severity": "HIGH",
+   "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-23437",
+    "CVE-2021-23437",
+    "PYSEC-2021-317",
+    "SNYK-PYTHON-PILLOW-1319443"
+   ],
+   "fixed": [
+    "8.3.2"
+   ],
+   "id": "GHSA-98vv-pw6r-q6q4",
+   "severity": "HIGH",
+   "summary": "Uncontrolled Resource Consumption in pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59205",
+    "CVE-2026-59205",
+    "PYSEC-2026-3453"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-9hw9-ch79-4vh6",
+   "severity": "HIGH",
+   "summary": "Pillow: Controlled heap out-of-bounds write in Pillow `ImageCmsTransform.apply()` via output mode mismatch"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25292",
+    "CVE-2021-25292",
+    "PYSEC-2021-38"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "GHSA-9hx2-hgq2-2g4f",
+   "severity": "MODERATE",
+   "summary": "Regular Expression Denial of Service (ReDoS) in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-24303",
+    "CVE-2022-24303",
+    "PYSEC-2022-168"
+   ],
+   "fixed": [
+    "9.0.1"
+   ],
+   "id": "GHSA-9j59-75qj-795w",
+   "severity": "HIGH",
+   "summary": "Path traversal in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96644",
+    "CVE-2026-96644",
+    "PYSEC-2026-4343"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-9v9v-9qvf-h2hj",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112404",
+    "CVE-2026-112404"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-c6hw-5grf-ff96",
+   "severity": "HIGH",
+   "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112406",
+    "CVE-2026-112406"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-f2g6-542v-9j58",
+   "severity": "HIGH",
+   "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27921",
+    "CVE-2021-27921",
+    "PYSEC-2021-40"
+   ],
+   "fixed": [
+    "8.1.2"
+   ],
+   "id": "GHSA-f4w8-cv6p-x6r5",
+   "severity": "HIGH",
+   "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59198",
+    "CVE-2026-59198",
+    "PYSEC-2026-3494"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-fj7v-r99m-22gq",
+   "severity": "MODERATE",
+   "summary": "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28675",
+    "CVE-2021-28675",
+    "PYSEC-2021-139"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-g6rj-rv7j-xwp4",
+   "severity": "HIGH",
+   "summary": "Pillow denial of service"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96637",
+    "CVE-2026-96637",
+    "PYSEC-2026-4338"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-g842-9rc4-69pw",
+   "severity": "HIGH",
+   "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112892",
+    "CVE-2026-112892"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-gg2r-wvfm-q9rx",
+   "severity": "HIGH",
+   "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28678",
+    "CVE-2021-28678",
+    "PYSEC-2021-94"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-hjfx-8p6c-g7gx",
+   "severity": "MODERATE",
+   "summary": "Insufficient Verification of Data Authenticity in Pillow"
+  },
+  {
+   "aliases": [
+    "A-299477569",
+    "ASB-A-299477569",
+    "CVE-2023-4863",
+    "CVE-2023-5129",
+    "PYSEC-2026-1794",
+    "RUSTSEC-2023-0060",
+    "RUSTSEC-2023-0061"
+   ],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "GHSA-j7hp-h8jx-5ppr",
+   "severity": "HIGH",
+   "summary": "libwebp: OOB write in BuildHuffmanTable"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112894",
+    "CVE-2026-112894"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-jg86-v3jv-hrpm",
+   "severity": "HIGH",
+   "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59200",
+    "CVE-2026-59200",
+    "PYSEC-2026-3495"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-jjj6-mw9f-p565",
+   "severity": "HIGH",
+   "summary": "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-45198",
+    "CVE-2022-45198",
+    "PYSEC-2022-42979"
+   ],
+   "fixed": [
+    "9.2.0"
+   ],
+   "id": "GHSA-m2vv-5vj5-2hm7",
+   "severity": "HIGH",
+   "summary": "Pillow vulnerable to Data Amplification attack."
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96640",
+    "CVE-2026-96640"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-mrfp-p49p-3hf2",
+   "severity": "HIGH",
+   "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25291",
+    "CVE-2021-25291",
+    "PYSEC-2021-37"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-mvg9-xffr-p774",
+   "severity": "HIGH",
+   "summary": "Out of bounds read in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25293",
+    "CVE-2021-25293",
+    "PYSEC-2021-39"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "GHSA-p43w-g3c5-g5mq",
+   "severity": "HIGH",
+   "summary": "Out of bounds read in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112895",
+    "CVE-2026-112895"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-p4wg-p73j-c528",
+   "severity": "HIGH",
+   "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96636",
+    "CVE-2026-96636",
+    "PYSEC-2026-4337"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-p8hx-v2p6-rp84",
+   "severity": "MODERATE",
+   "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112896",
+    "CVE-2026-112896",
+    "PYSEC-2026-4334"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-pchr-8j38-3x4p",
+   "severity": "HIGH",
+   "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55380",
+    "CVE-2026-55380",
+    "PYSEC-2026-2256"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-phj9-mv4w-65pm",
+   "severity": "HIGH",
+   "summary": "Pillow `GdImageFile._open()`: image dimensions accepted without `_decompression_bomb_check()`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22815",
+    "CVE-2022-22815",
+    "PYSEC-2022-8"
+   ],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "GHSA-pw3c-h7wp-cvhx",
+   "severity": "MODERATE",
+   "summary": "Improper Initialization in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112897",
+    "CVE-2026-112897"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-q45j-58j2-45rg",
+   "severity": "HIGH",
+   "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28677",
+    "CVE-2021-28677",
+    "PYSEC-2021-93"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-q5hq-fp76-qmrc",
+   "severity": "HIGH",
+   "summary": "Uncontrolled Resource Consumption in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42310",
+    "CVE-2026-42310",
+    "PYSEC-2026-2874"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "GHSA-r73j-pqj5-w3x7",
+   "severity": "MODERATE",
+   "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25288",
+    "CVE-2021-25288",
+    "PYSEC-2021-138"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "GHSA-rwv7-3v45-hg29",
+   "severity": "HIGH",
+   "summary": "Pillow Out-of-bounds Read vulnerability"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112899",
+    "CVE-2026-112899"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-vx6w-vv9f-6gvg",
+   "severity": "MODERATE",
+   "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112900",
+    "CVE-2026-112900"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-w889-685w-c8fh",
+   "severity": "CRITICAL",
+   "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42308",
+    "CVE-2026-42308",
+    "PYSEC-2026-165"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "GHSA-wjx4-4jcj-g98j",
+   "severity": "MODERATE",
+   "summary": "Pillow has an integer overflow when processing fonts"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-128066",
+    "CVE-2026-128066"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-wqgw-9xfh-qf2g",
+   "severity": "MODERATE",
+   "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-128067",
+    "CVE-2026-128067"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xcvg-w56q-r89m",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112901",
+    "CVE-2026-112901",
+    "PYSEC-2026-4335"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xgh8-jp6q-p5x8",
+   "severity": "MODERATE",
+   "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59197",
+    "CVE-2026-59197",
+    "PYSEC-2026-3454"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "GHSA-xj96-63gp-2gmr",
+   "severity": "HIGH",
+   "summary": "Pillow: Heap out-of-bounds write in `ImageFilter.RankFilter` via integer overflow in `ImagingExpand`"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22816",
+    "CVE-2022-22816",
+    "PYSEC-2022-9"
+   ],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "GHSA-xrcv-f9gm-v42c",
+   "severity": "MODERATE",
+   "summary": "Out-of-bounds Read in Pillow"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112902",
+    "CVE-2026-112902",
+    "PYSEC-2026-4363"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "GHSA-xvh5-g6gv-559v",
+   "severity": "HIGH",
+   "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25287",
+    "CVE-2021-25287",
+    "GHSA-77gc-v2xv-rvvh"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-137",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25288",
+    "CVE-2021-25288",
+    "GHSA-rwv7-3v45-hg29"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-138",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28675",
+    "CVE-2021-28675",
+    "GHSA-g6rj-rv7j-xwp4"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-139",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-23437",
+    "CVE-2021-23437",
+    "GHSA-98vv-pw6r-q6q4",
+    "SNYK-PYTHON-PILLOW-1319443"
+   ],
+   "fixed": [
+    "8.3.2",
+    "9e08eb8f78fdfd2f476e1b20b7cf38683754866b"
+   ],
+   "id": "PYSEC-2021-317",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-34552",
+    "CVE-2021-34552",
+    "GHSA-7534-mm45-c74v"
+   ],
+   "fixed": [
+    "8.3.0"
+   ],
+   "id": "PYSEC-2021-331",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25289",
+    "CVE-2021-25289",
+    "GHSA-57h3-9rgr-c24m"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-35",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25290",
+    "CVE-2021-25290",
+    "GHSA-8xjq-8fcg-g5hw"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-36",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25291",
+    "CVE-2021-25291",
+    "GHSA-mvg9-xffr-p774"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-37",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25292",
+    "CVE-2021-25292",
+    "GHSA-9hx2-hgq2-2g4f"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-38",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-25293",
+    "CVE-2021-25293",
+    "GHSA-p43w-g3c5-g5mq"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-39",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27921",
+    "CVE-2021-27921",
+    "GHSA-f4w8-cv6p-x6r5"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-40",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27922",
+    "CVE-2021-27922",
+    "GHSA-3wvg-mj6g-m9cv"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-41",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-27923",
+    "CVE-2021-27923",
+    "GHSA-95q3-8gr9-gm8w"
+   ],
+   "fixed": [
+    "8.1.1"
+   ],
+   "id": "PYSEC-2021-42",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28676",
+    "CVE-2021-28676",
+    "GHSA-7r7m-5h27-29hp"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-92",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28677",
+    "CVE-2021-28677",
+    "GHSA-q5hq-fp76-qmrc"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-93",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2021-28678",
+    "CVE-2021-28678",
+    "GHSA-hjfx-8p6c-g7gx"
+   ],
+   "fixed": [
+    "8.2.0"
+   ],
+   "id": "PYSEC-2021-94",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22817",
+    "CVE-2022-22817",
+    "GHSA-8vj2-vxx3-667w"
+   ],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "PYSEC-2022-10",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-24303",
+    "CVE-2022-24303",
+    "GHSA-9j59-75qj-795w"
+   ],
+   "fixed": [
+    "9.0.1"
+   ],
+   "id": "PYSEC-2022-168",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-45198",
+    "CVE-2022-45198",
+    "GHSA-m2vv-5vj5-2hm7"
+   ],
+   "fixed": [
+    "9.2.0",
+    "11918eac0628ec8ac0812670d9838361ead2d6a4"
+   ],
+   "id": "PYSEC-2022-42979",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-45199",
+    "CVE-2022-45199",
+    "GHSA-q4mp-jvh2-76fj"
+   ],
+   "fixed": [
+    "9.3.0",
+    "2444cddab2f83f28687c7c20871574acbb6dbcf3"
+   ],
+   "id": "PYSEC-2022-42980",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22815",
+    "CVE-2022-22815",
+    "GHSA-pw3c-h7wp-cvhx"
+   ],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "PYSEC-2022-8",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2022-22816",
+    "CVE-2022-22816",
+    "GHSA-xrcv-f9gm-v42c"
+   ],
+   "fixed": [
+    "9.0.0"
+   ],
+   "id": "PYSEC-2022-9",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "PYSEC-2023-175",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-44271",
+    "CVE-2023-44271",
+    "GHSA-8ghj-p4vj-mr35"
+   ],
+   "fixed": [
+    "1fe1bb49c452b0318cad12ea9d97c3bef188e9a7",
+    "10.0.0"
+   ],
+   "id": "PYSEC-2023-227",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42308",
+    "CVE-2026-42308",
+    "GHSA-wjx4-4jcj-g98j"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "PYSEC-2026-165",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2024-28219",
+    "CVE-2024-28219",
+    "GHSA-44wm-f244-xhp3"
+   ],
+   "fixed": [
+    "10.3.0"
+   ],
+   "id": "PYSEC-2026-1793",
+   "severity": "UNKNOWN",
+   "summary": "Pillow buffer overflow vulnerability"
+  },
+  {
+   "aliases": [
+    "A-299477569",
+    "ASB-A-299477569",
+    "CVE-2023-4863",
+    "CVE-2023-5129",
+    "GHSA-j7hp-h8jx-5ppr",
+    "RUSTSEC-2023-0060",
+    "RUSTSEC-2023-0061"
+   ],
+   "fixed": [
+    "10.0.1"
+   ],
+   "id": "PYSEC-2026-1794",
+   "severity": "UNKNOWN",
+   "summary": "libwebp: OOB write in BuildHuffmanTable"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54059",
+    "CVE-2026-54059",
+    "GHSA-8v84-f9pq-wr9x"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2253",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54060",
+    "CVE-2026-54060",
+    "GHSA-5x94-69rx-g8h2"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2254",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55379",
+    "CVE-2026-55379",
+    "GHSA-45hq-cxwh-f6vc"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2255",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55380",
+    "CVE-2026-55380",
+    "GHSA-phj9-mv4w-65pm"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2256",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-55798",
+    "CVE-2026-55798",
+    "GHSA-4x4j-2g7c-83w6"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-2257",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-42310",
+    "CVE-2026-42310",
+    "GHSA-r73j-pqj5-w3x7"
+   ],
+   "fixed": [
+    "12.2.0"
+   ],
+   "id": "PYSEC-2026-2874",
+   "severity": "UNKNOWN",
+   "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59199",
+    "CVE-2026-59199",
+    "GHSA-6r8x-57c9-28j4"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3451",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59205",
+    "CVE-2026-59205",
+    "GHSA-9hw9-ch79-4vh6"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3453",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59197",
+    "CVE-2026-59197",
+    "GHSA-xj96-63gp-2gmr"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3454",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-54058",
+    "CVE-2026-54058",
+    "GHSA-62p4-gmf7-7g93"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3493",
+   "severity": "UNKNOWN",
+   "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59198",
+    "CVE-2026-59198",
+    "GHSA-fj7v-r99m-22gq"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3494",
+   "severity": "UNKNOWN",
+   "summary": "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-59200",
+    "CVE-2026-59200",
+    "GHSA-jjj6-mw9f-p565"
+   ],
+   "fixed": [
+    "12.3.0"
+   ],
+   "id": "PYSEC-2026-3495",
+   "severity": "UNKNOWN",
+   "summary": "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()"
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112392",
+    "CVE-2026-112392",
+    "GHSA-27h8-gf7j-v5hc"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4326",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112394",
+    "CVE-2026-112394",
+    "GHSA-4558-3h8r-v8xp"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4327",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112397",
+    "CVE-2026-112397",
+    "GHSA-58r4-6rv3-gfh8"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4329",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112398",
+    "CVE-2026-112398",
+    "GHSA-5x8w-8jj5-q52h"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4330",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112402",
+    "CVE-2026-112402",
+    "GHSA-7mwm-ghpf-9vrm"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4331",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112403",
+    "CVE-2026-112403",
+    "GHSA-8g5g-8vmr-9782"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4332",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112896",
+    "CVE-2026-112896",
+    "GHSA-pchr-8j38-3x4p"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4334",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112901",
+    "CVE-2026-112901",
+    "GHSA-xgh8-jp6q-p5x8"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4335",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96636",
+    "CVE-2026-96636",
+    "GHSA-p8hx-v2p6-rp84"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4337",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96637",
+    "CVE-2026-96637",
+    "GHSA-g842-9rc4-69pw"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4338",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96641",
+    "CVE-2026-96641",
+    "GHSA-4rm8-3hmm-39fg"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4340",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96642",
+    "CVE-2026-96642",
+    "GHSA-3j72-p6qg-6xp7"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4341",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-96644",
+    "CVE-2026-96644",
+    "GHSA-9v9v-9qvf-h2hj"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4343",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2026-112902",
+    "CVE-2026-112902",
+    "GHSA-xvh5-g6gv-559v"
+   ],
+   "fixed": [
+    "13.0.0"
+   ],
+   "id": "PYSEC-2026-4363",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "BIT-pillow-2023-50447",
+    "CVE-2023-50447",
+    "GHSA-3f63-hfp8-52jq"
+   ],
+   "fixed": [
+    "10.2.0"
+   ],
+   "id": "PYSEC-2026-457",
+   "severity": "UNKNOWN",
+   "summary": "Arbitrary Code Execution in Pillow"
+  }
+ ],
+ "requests==2.25.0": [
+  {
+   "aliases": [
+    "CVE-2024-47081",
+    "PYSEC-2026-1872"
+   ],
+   "fixed": [
+    "2.32.4"
+   ],
+   "id": "GHSA-9hjg-9r4m-mvj7",
+   "severity": "MODERATE",
+   "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs"
+  },
+  {
+   "aliases": [
+    "CVE-2024-35195",
+    "PYSEC-2026-1873"
+   ],
+   "fixed": [
+    "2.32.0"
+   ],
+   "id": "GHSA-9wx4-h78v-vm56",
+   "severity": "MODERATE",
+   "summary": "Requests `Session` object does not verify requests after making first request with verify=False"
+  },
+  {
+   "aliases": [
+    "CVE-2026-25645",
+    "PYSEC-2026-2275"
+   ],
+   "fixed": [
+    "2.33.0"
+   ],
+   "id": "GHSA-gc5v-m9x4-r6x2",
+   "severity": "MODERATE",
+   "summary": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function"
+  },
+  {
+   "aliases": [
+    "CVE-2023-32681",
+    "PYSEC-2023-74"
+   ],
+   "fixed": [
+    "2.31.0"
+   ],
+   "id": "GHSA-j8r2-6x86-q33q",
+   "severity": "MODERATE",
+   "summary": "Unintended leak of Proxy-Authorization header in requests"
+  },
+  {
+   "aliases": [
+    "CVE-2023-32681",
+    "GHSA-j8r2-6x86-q33q"
+   ],
+   "fixed": [
+    "2.31.0",
+    "74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5"
+   ],
+   "id": "PYSEC-2023-74",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2024-47081",
+    "GHSA-9hjg-9r4m-mvj7"
+   ],
+   "fixed": [
+    "2.32.4"
+   ],
+   "id": "PYSEC-2026-1872",
+   "severity": "UNKNOWN",
+   "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs"
+  },
+  {
+   "aliases": [
+    "CVE-2024-35195",
+    "GHSA-9wx4-h78v-vm56"
+   ],
+   "fixed": [
+    "2.32.0"
+   ],
+   "id": "PYSEC-2026-1873",
+   "severity": "UNKNOWN",
+   "summary": "Requests `Session` object does not verify requests after making first request with verify=False"
+  },
+  {
+   "aliases": [
+    "CVE-2026-25645",
+    "GHSA-gc5v-m9x4-r6x2"
+   ],
+   "fixed": [
+    "2.33.0"
+   ],
+   "id": "PYSEC-2026-2275",
+   "severity": "UNKNOWN",
+   "summary": ""
+  }
+ ],
+ "requests==2.34.2": [],
+ "urllib3==1.26.20": [
+  {
+   "aliases": [
+    "CVE-2025-66471",
+    "PYSEC-2026-1994"
+   ],
+   "fixed": [
+    "2.6.0"
+   ],
+   "id": "GHSA-2xpw-w6gg-jr37",
+   "severity": "HIGH",
+   "summary": "urllib3 streaming API improperly handles highly compressed data"
+  },
+  {
+   "aliases": [
+    "CVE-2026-21441",
+    "PYSEC-2026-1996"
+   ],
+   "fixed": [
+    "2.6.3"
+   ],
+   "id": "GHSA-38jv-5279-wg99",
+   "severity": "HIGH",
+   "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)"
+  },
+  {
+   "aliases": [
+    "CVE-2026-97687",
+    "PYSEC-2026-4175"
+   ],
+   "fixed": [
+    "2.8.0"
+   ],
+   "id": "GHSA-8988-9cw3-xx77",
+   "severity": "HIGH",
+   "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden"
+  },
+  {
+   "aliases": [
+    "CVE-2025-66418",
+    "PYSEC-2026-1998"
+   ],
+   "fixed": [
+    "2.6.0"
+   ],
+   "id": "GHSA-gm62-xv2j-4w53",
+   "severity": "HIGH",
+   "summary": "urllib3 allows an unbounded number of links in the decompression chain"
+  },
+  {
+   "aliases": [
+    "CVE-2025-50181",
+    "PYSEC-2026-1999"
+   ],
+   "fixed": [
+    "2.5.0"
+   ],
+   "id": "GHSA-pq67-6m6q-mj2v",
+   "severity": "MODERATE",
+   "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation"
+  },
+  {
+   "aliases": [
+    "CVE-2026-44431",
+    "PYSEC-2026-141"
+   ],
+   "fixed": [
+    "2.7.0"
+   ],
+   "id": "GHSA-qccp-gfcp-xxvc",
+   "severity": "HIGH",
+   "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects"
+  },
+  {
+   "aliases": [
+    "CVE-2026-97689",
+    "PYSEC-2026-4177"
+   ],
+   "fixed": [
+    "2.8.0"
+   ],
+   "id": "GHSA-vxq7-64xx-v4gw",
+   "severity": "HIGH",
+   "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory"
+  },
+  {
+   "aliases": [
+    "CVE-2026-44431",
+    "GHSA-qccp-gfcp-xxvc"
+   ],
+   "fixed": [
+    "2.7.0"
+   ],
+   "id": "PYSEC-2026-141",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2025-66471",
+    "GHSA-2xpw-w6gg-jr37"
+   ],
+   "fixed": [
+    "2.6.0"
+   ],
+   "id": "PYSEC-2026-1994",
+   "severity": "UNKNOWN",
+   "summary": "urllib3 streaming API improperly handles highly compressed data"
+  },
+  {
+   "aliases": [
+    "CVE-2026-21441",
+    "GHSA-38jv-5279-wg99"
+   ],
+   "fixed": [
+    "2.6.3"
+   ],
+   "id": "PYSEC-2026-1996",
+   "severity": "UNKNOWN",
+   "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)"
+  },
+  {
+   "aliases": [
+    "CVE-2025-66418",
+    "GHSA-gm62-xv2j-4w53"
+   ],
+   "fixed": [
+    "2.6.0"
+   ],
+   "id": "PYSEC-2026-1998",
+   "severity": "UNKNOWN",
+   "summary": "urllib3 allows an unbounded number of links in the decompression chain"
+  },
+  {
+   "aliases": [
+    "CVE-2025-50181",
+    "GHSA-pq67-6m6q-mj2v"
+   ],
+   "fixed": [
+    "2.5.0"
+   ],
+   "id": "PYSEC-2026-1999",
+   "severity": "UNKNOWN",
+   "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation"
+  },
+  {
+   "aliases": [
+    "CVE-2026-97687",
+    "GHSA-8988-9cw3-xx77"
+   ],
+   "fixed": [
+    "2.8.0"
+   ],
+   "id": "PYSEC-2026-4175",
+   "severity": "UNKNOWN",
+   "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden"
+  },
+  {
+   "aliases": [
+    "CVE-2026-97689",
+    "GHSA-vxq7-64xx-v4gw"
+   ],
+   "fixed": [
+    "2.8.0"
+   ],
+   "id": "PYSEC-2026-4177",
+   "severity": "UNKNOWN",
+   "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory"
+  }
+ ],
+ "urllib3==2.8.0": [],
+ "werkzeug==2.0.1": [
+  {
+   "aliases": [
+    "CVE-2026-27199",
+    "PYSEC-2026-2320"
+   ],
+   "fixed": [
+    "3.1.6"
+   ],
+   "id": "GHSA-29vq-49wr-vm6x",
+   "severity": "MODERATE",
+   "summary": " Werkzeug safe_join() allows Windows special device names"
+  },
+  {
+   "aliases": [
+    "CVE-2024-34069",
+    "PYSEC-2026-2043"
+   ],
+   "fixed": [
+    "3.0.3"
+   ],
+   "id": "GHSA-2g68-c3qc-8985",
+   "severity": "HIGH",
+   "summary": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain"
+  },
+  {
+   "aliases": [
+    "CVE-2026-21860",
+    "PYSEC-2026-2044"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "GHSA-87hc-h4r5-73f7",
+   "severity": "MODERATE",
+   "summary": " Werkzeug safe_join() allows Windows special device names with compound extensions"
+  },
+  {
+   "aliases": [
+    "CVE-2024-49766",
+    "PYSEC-2026-2045"
+   ],
+   "fixed": [
+    "3.0.6"
+   ],
+   "id": "GHSA-f9vj-2wh5-fj8j",
+   "severity": "MODERATE",
+   "summary": "Werkzeug safe_join not safe on Windows"
+  },
+  {
+   "aliases": [
+    "CVE-2026-102598",
+    "PYSEC-2026-4312"
+   ],
+   "fixed": [
+    "3.1.9"
+   ],
+   "id": "GHSA-g6x2-hccm-hh4m",
+   "severity": "MODERATE",
+   "summary": "Werkzeug safe_join() allows Windows special device names"
+  },
+  {
+   "aliases": [
+    "CVE-2025-66221",
+    "PYSEC-2026-2046"
+   ],
+   "fixed": [
+    "3.1.4"
+   ],
+   "id": "GHSA-hgf8-39gv-g3f2",
+   "severity": "MODERATE",
+   "summary": "Werkzeug safe_join() allows Windows special device names"
+  },
+  {
+   "aliases": [
+    "CVE-2023-46136",
+    "PYSEC-2023-221"
+   ],
+   "fixed": [
+    "2.3.8",
+    "3.0.1"
+   ],
+   "id": "GHSA-hrfv-mqp8-q5rw",
+   "severity": "MODERATE",
+   "summary": "Werkzeug DoS: High resource usage when parsing multipart/form-data containing a large part with CR/LF character at the beginning"
+  },
+  {
+   "aliases": [
+    "CVE-2023-23934",
+    "PYSEC-2023-57"
+   ],
+   "fixed": [
+    "2.2.3"
+   ],
+   "id": "GHSA-px8h-6qxv-m22q",
+   "severity": "LOW",
+   "summary": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass"
+  },
+  {
+   "aliases": [
+    "CVE-2024-49767",
+    "PYSEC-2026-1860",
+    "PYSEC-2026-3417"
+   ],
+   "fixed": [
+    "3.0.6"
+   ],
+   "id": "GHSA-q34m-jh98-gwm2",
+   "severity": "MODERATE",
+   "summary": "Werkzeug possible resource exhaustion when parsing file data in forms"
+  },
+  {
+   "aliases": [
+    "CVE-2023-25577",
+    "PYSEC-2023-58"
+   ],
+   "fixed": [
+    "2.2.3"
+   ],
+   "id": "GHSA-xg9f-g7g7-2323",
+   "severity": "HIGH",
+   "summary": "High resource usage when parsing multipart form data with many fields"
+  },
+  {
+   "aliases": [
+    "CVE-2022-29361"
+   ],
+   "fixed": [
+    "2.1.1",
+    "9a3a981d70d2e9ec3344b5192f86fcaf3210cd85"
+   ],
+   "id": "PYSEC-2022-203",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2023-46136",
+    "GHSA-hrfv-mqp8-q5rw"
+   ],
+   "fixed": [
+    "2.3.8",
+    "3.0.1",
+    "f3c803b3ade485a45f12b6d6617595350c0f03e2",
+    "f2300208d5e2a5076cbbb4c2aad71096fd040ef9"
+   ],
+   "id": "PYSEC-2023-221",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2023-23934",
+    "GHSA-px8h-6qxv-m22q"
+   ],
+   "fixed": [
+    "2.2.3",
+    "cf275f42acad1b5950c50ffe8ef58fe62cdce028"
+   ],
+   "id": "PYSEC-2023-57",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2023-25577",
+    "GHSA-xg9f-g7g7-2323"
+   ],
+   "fixed": [
+    "2.2.3",
+    "517cac5a804e8c4dc4ed038bb20dacd038e7a9f1"
+   ],
+   "id": "PYSEC-2023-58",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2024-34069",
+    "GHSA-2g68-c3qc-8985"
+   ],
+   "fixed": [
+    "3.0.3"
+   ],
+   "id": "PYSEC-2026-2043",
+   "severity": "UNKNOWN",
+   "summary": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain"
+  },
+  {
+   "aliases": [
+    "CVE-2026-21860",
+    "GHSA-87hc-h4r5-73f7"
+   ],
+   "fixed": [
+    "3.1.5"
+   ],
+   "id": "PYSEC-2026-2044",
+   "severity": "UNKNOWN",
+   "summary": " Werkzeug safe_join() allows Windows special device names with compound extensions"
+  },
+  {
+   "aliases": [
+    "CVE-2024-49766",
+    "GHSA-f9vj-2wh5-fj8j"
+   ],
+   "fixed": [
+    "3.0.6"
+   ],
+   "id": "PYSEC-2026-2045",
+   "severity": "UNKNOWN",
+   "summary": "Werkzeug safe_join not safe on Windows"
+  },
+  {
+   "aliases": [
+    "CVE-2025-66221",
+    "GHSA-hgf8-39gv-g3f2"
+   ],
+   "fixed": [
+    "3.1.4"
+   ],
+   "id": "PYSEC-2026-2046",
+   "severity": "UNKNOWN",
+   "summary": "Werkzeug safe_join() allows Windows special device names"
+  },
+  {
+   "aliases": [
+    "CVE-2026-27199",
+    "GHSA-29vq-49wr-vm6x"
+   ],
+   "fixed": [
+    "3.1.6"
+   ],
+   "id": "PYSEC-2026-2320",
+   "severity": "UNKNOWN",
+   "summary": ""
+  },
+  {
+   "aliases": [
+    "CVE-2024-49767",
+    "GHSA-q34m-jh98-gwm2",
+    "PYSEC-2026-1860"
+   ],
+   "fixed": [
+    "3.0.6"
+   ],
+   "id": "PYSEC-2026-3417",
+   "severity": "UNKNOWN",
+   "summary": "Werkzeug possible resource exhaustion when parsing file data in forms"
+  },
+  {
+   "aliases": [
+    "CVE-2026-102598",
+    "GHSA-g6x2-hccm-hh4m"
+   ],
+   "fixed": [
+    "3.1.9"
+   ],
+   "id": "PYSEC-2026-4312",
+   "severity": "UNKNOWN",
+   "summary": "Werkzeug safe_join() allows Windows special device names"
+  }
+ ],
+ "werkzeug==3.1.9": []
+}
