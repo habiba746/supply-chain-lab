@@ -12,6 +12,7 @@
     "charset-normalizer": "3.5.3",
     "idna": "2.10",
     "urllib3": "2.8.0",
+        "colorama": "0.4.6",
     "pillow": ["10.0.0", "13.0.0"]
   }
 }
